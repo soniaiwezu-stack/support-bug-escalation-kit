@@ -55,4 +55,30 @@ Before sending a ticket to engineering, verify:
 
 3. Can I reproduce it? Test on a staging or demo account to confirm the pattern.
 
-4. Is the customer updated? Send a warm, proactive message letting the user know their issue is being investigated.
+4. Is the customer updated? Send a warm, proactive message letting the user know their issue is being investigated. Ensure that you communicate a realistic timeline for resolution of this issue.
+
+
+Bonus Step: Proactive SLA Follow-Up & Customer Ownership
+
+If engineering investigation takes longer than the promised timeline, never leave the customer guessing. Proactively follow up on the ticket to:
+
+1. Acknowledge the delay transparently without making excuses.
+
+2. Reassure the user that the issue is actively being investigated by engineering.
+
+3. Set a clear expectation for when they will hear from you next—and follow through once resolved.
+
+
+Customer Experience Metrics This Improves
+
+Closing the communication loop while isolating bugs directly drives measurable improvements across key support KPIs:
+
+• CSAT (Customer Satisfaction Score): Proactive updates eliminate user anxiety during delays, turning a potentially frustrating bug into a high-rated support interaction.
+
+• CES (Customer Effort Score): Customers don't have to chase support for status updates or repeat their issue across multiple channels.
+
+• Ticket Reopen & Follow-Up Volume: Clear status check-ins prevent "Any update on this?" duplicate tickets from cluttering the queue.
+
+• Customer Retention & Brand Advocacy: Transparent ownership during technical hiccups builds long-term trust—especially in high-stakes environments like Fintech and SaaS.
+
+
