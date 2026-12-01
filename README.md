@@ -1,7 +1,7 @@
 # support-bug-escalation-kit
 A practical Customer Support Bug Escalation &amp; Triage Kit showing how I investigate, reproduce, and document issues across SaaS, Fintech, APIs, and mobile apps before escalating to Jira.
 
-Summary & Severity
+**Summary & Severity**
 
 • Issue Title: [Feature/Area] Brief description of unexpected behavior
 
@@ -10,7 +10,7 @@ Summary & Severity
 • Affected Users: Single user / Multiple reports (# of linked tickets)
 
 
-Environment Details
+**Environment Details**
 
 • Platform: Web App / iOS / Android / REST API
 
@@ -21,7 +21,7 @@ Environment Details
 • Timestamp & Timezone: YYYY-MM-DD HH:MM UTC
 
 
-Steps to Reproduce
+**Steps to Reproduce**
 
 1. Navigate to [Page / Endpoint].
 
@@ -34,7 +34,7 @@ Steps to Reproduce
 • Actual Behavior: What actually happened (include exact error message or HTTP status code, e.g., 400 Bad Request / 504 Gateway Timeout).
 
 
-Supporting Evidence
+**Supporting Evidence**
 
 • [ ] Screenshot or screen recording attached
 
@@ -45,9 +45,9 @@ Supporting Evidence
 • [ ] Workaround shared with the customer? (Yes / No)
 
 
-Pre-Escalation Triage Checklist
+**Pre-Escalation Triage Checklist**
 
-Before sending a ticket to engineering, verify:
+**Before sending a ticket to engineering, verify:**
 
 1. Is it a known issue? Check active incidents and open Jira bugs first.
 
@@ -58,7 +58,7 @@ Before sending a ticket to engineering, verify:
 4. Is the customer updated? Send a warm, proactive message letting the user know their issue is being investigated. Ensure that you communicate a realistic timeline for resolution of this issue.
 
 
-Bonus Step: Proactive SLA Follow-Up & Customer Ownership
+**Bonus Step: Proactive SLA Follow-Up & Customer Ownership**
 
 If engineering investigation takes longer than the promised timeline, never leave the customer guessing. Proactively follow up on the ticket to:
 
@@ -69,7 +69,7 @@ If engineering investigation takes longer than the promised timeline, never leav
 3. Set a clear expectation for when they will hear from you next—and follow through once resolved.
 
 
-Customer Experience Metrics This Improves
+**Customer Experience Metrics This Improves**
 
 Closing the communication loop while isolating bugs directly drives measurable improvements across key support KPIs:
 
@@ -79,6 +79,16 @@ Closing the communication loop while isolating bugs directly drives measurable i
 
 • Ticket Reopen & Follow-Up Volume: Clear status check-ins prevent "Any update on this?" duplicate tickets from cluttering the queue.
 
-• Customer Retention & Brand Advocacy: Transparent ownership during technical hiccups builds long-term trust—especially in high-stakes environments like Fintech and SaaS.
+• Customer Retention & Brand Advocacy: Transparent ownership during technical hiccups builds long-term trustespecially in high-stakes environments like Fintech and SaaS.
 
+I hope these help you in your ticket! 
+
+Best of luck!
+
+---
+
+### ⭐ Found This Helpful?
+If these templates saved you time or gave you fresh ideas for your support workflows, please click the **⭐ Star** button at the top-right of this page! 
+
+Have a scenario you'd love to see added? Feel free to open an **Issue** or connect with me on [LinkedIn](https://www.linkedin.com/in/iwezu-sonia)—I'd love to hear from you!
 
